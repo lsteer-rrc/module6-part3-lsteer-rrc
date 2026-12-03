@@ -50,3 +50,4 @@ The Student Portfolio Microservice aims to provide a platform where students can
     API Proxy/Web Server: Nginx
 
     Containerization (Recommended): Docker, Docker Compose (for local development)
+    
