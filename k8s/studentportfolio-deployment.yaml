@@ -15,9 +15,11 @@ spec:
       labels:
         app: studentportfolio
     spec:
+      imagePullSecrets:
+        - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: studentportfolio:latest
+          image: ghcr.io/lsteer-rrc/module6-part3-lsteer-rrc-studentportfolio:0091abac318102dd17faffcda0df08ef079adcb7
           imagePullPolicy: IfNotPresent
           ports:
             - name: http

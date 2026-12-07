@@ -28,7 +28,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/lsteer-rrc/module6-part3-lsteer-rrc/backend:latest
+          image: ghcr.io/lsteer-rrc/module6-part3-lsteer-rrc-backend:0091abac318102dd17faffcda0df08ef079adcb7
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
